@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100..900;1,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased selection:bg-indigo-500/30;
+}
+
+/* Custom scrollbar for better look */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-300 rounded-full;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-slate-400;
+}
+
+/* AI4Bharat Transliteration Menu Styles */
+.react-transliterate-typeahead-menu {
+  @apply bg-white border border-slate-200 rounded-xl shadow-2xl z-[100] min-w-[200px] overflow-hidden !mt-2;
+}
+
+.react-transliterate-typeahead-custom-list {
+  @apply flex flex-col p-1;
+}
+
+.react-transliterate-typeahead-custom-list li {
+  @apply px-4 py-2 text-lg font-medium text-slate-700 cursor-pointer rounded-lg transition-colors border-b border-transparent;
+}
+
+.react-transliterate-typeahead-custom-list li:last-child {
+  @apply border-none;
+}
+
+.react-transliterate-typeahead-custom-list li:hover {
+  @apply bg-indigo-50 text-indigo-600;
+}
+
+.react-transliterate-typeahead-custom-list li.active {
+  @apply bg-indigo-600 text-white;
+}
