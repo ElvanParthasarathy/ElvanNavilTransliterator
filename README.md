@@ -19,4 +19,4 @@ npm run lint    # Runs TypeScript check
 
 ## License
 
-Licensed under the [Apache License 2.0](LICENSE) (see [NOTICE](NOTICE) for required attribution) — Copyright (c) 2026 Elvan Parthasarathy.
+Licensed under the [GNU AGPL v3.0](LICENSE) (see [NOTICE](NOTICE) for attribution) — Copyright (c) 2026 Elvan Parthasarathy.

@@ -36,7 +36,7 @@
     "vite": "^6.2.0"
   },
   "description": "Tamil <-> Latin phonetic transliteration web tool built with React 19, Vite, and Express.",
-  "license": "Apache-2.0",
+  "license": "AGPL-3.0-or-later",
   "author": {
     "name": "Elvan Parthasarathy",
     "email": "elvanpartha@gmail.com",
