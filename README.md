@@ -1,20 +1,22 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Elvan Navil Transliterator
 
-# Run and deploy your AI Studio app
+Interactive Tamil <-> Latin phonetic transliteration suite built with React 19, TypeScript, Tailwind CSS, Vite, and Express.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/a5fb72c2-12ff-495b-a3ab-aa8da8eff65b
+- Bidirectional Tamil -> Latin and English -> Tamil transliteration (`src/utils/transliterate.ts`, `src/utils/englishToTamil.ts`)
+- Multiple transliteration rulesets and rule reference panel
+- Quick copy, clear, and live conversion preview
 
-## Run Locally
+## Development
 
-**Prerequisites:**  Node.js
+```bash
+npm install
+npm run dev     # Starts dev server (server.ts / Vite)
+npm run build   # Builds production bundle
+npm run lint    # Runs TypeScript check
+```
 
+## License
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Licensed under the [MIT License](LICENSE) — Copyright (c) 2026 Elvan Parthasarathy.
